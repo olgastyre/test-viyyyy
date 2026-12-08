@@ -11,6 +11,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-TEQ5RLB68B');
+  gtag('config', 'AW-18623478803');
 </script>
 
 <title>Кузня VIY — ножі, шаблі, мечі, катана та сокири ручної роботи</title>
@@ -4377,6 +4378,8 @@ document.addEventListener("DOMContentLoaded", function() {
              : /facebook\.com/.test(href) ? 'facebook'
              : 'other';
       track('contact_click', { channel: ch, link_url: href, label: labelOf(a) });
+      // Google Ads conversion: only real contact channels (not YouTube/Facebook)
+      if (/^tel:|^mailto:|wa\.me|t\.me|viber/.test(href)) track('conversion', { send_to: 'AW-18623478803/cAZiCJW6kMgdEJP4rrBF', value: 1.0, currency: 'EUR' });
       return;
     }
 
