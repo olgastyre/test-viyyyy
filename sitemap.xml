@@ -1,9 +1,526 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://knifeviy.com.ua/</loc>
-    <lastmod>2026-07-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img008.webp</image:loc>
+      <image:title>ViY — Кузня Вія</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/master.jpg</image:loc>
+      <image:title>Андрій Струневич — майстер кузні VIY</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img009.webp</image:loc>
+      <image:title>Тактичний ніж «Хорнет» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img010.webp</image:loc>
+      <image:title>Тактичний ніж «Хорнет» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img011.webp</image:loc>
+      <image:title>Тактичний ніж «Хорнет» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img012.webp</image:loc>
+      <image:title>Тактичний ніж «Хорнет» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img013.webp</image:loc>
+      <image:title>Тактичний ніж «Хорнет» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img014.webp</image:loc>
+      <image:title>Тактичний ніж «Хорнет» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img015.webp</image:loc>
+      <image:title>Ніж «Пумба» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img016.webp</image:loc>
+      <image:title>Ніж «Пумба» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img017.webp</image:loc>
+      <image:title>Ніж «Пумба» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img018.webp</image:loc>
+      <image:title>Ніж «Пумба» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img019.webp</image:loc>
+      <image:title>Ніж «Пумба» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img020.webp</image:loc>
+      <image:title>Ніж «Пумба» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img021.webp</image:loc>
+      <image:title>Ніж «Тичковий» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img022.webp</image:loc>
+      <image:title>Ніж «Тичковий» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img023.webp</image:loc>
+      <image:title>Ніж «Тичковий» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img024.webp</image:loc>
+      <image:title>Ніж «Тичковий» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img025.webp</image:loc>
+      <image:title>Ніж «Тичковий» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img026.webp</image:loc>
+      <image:title>Ніж «Тичковий» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img027.webp</image:loc>
+      <image:title>Кований ніж «Дикий» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img028.webp</image:loc>
+      <image:title>Кований ніж «Дикий» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img029.webp</image:loc>
+      <image:title>Кований ніж «Дикий» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img030.webp</image:loc>
+      <image:title>Кований ніж «Дикий» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img031.webp</image:loc>
+      <image:title>Кований ніж «Дикий» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img032.webp</image:loc>
+      <image:title>Кований ніж «Дикий» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img033.webp</image:loc>
+      <image:title>Кинджал «Гном» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img034.webp</image:loc>
+      <image:title>Кинджал «Гном» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img035.webp</image:loc>
+      <image:title>Кинджал «Гном» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img036.webp</image:loc>
+      <image:title>Кинджал «Гном» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img037.webp</image:loc>
+      <image:title>Кинджал «Гном» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img038.webp</image:loc>
+      <image:title>Кинджал «Гном» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img039.webp</image:loc>
+      <image:title>Кований ніж «Польовий» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img040.webp</image:loc>
+      <image:title>Кований ніж «Польовий» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img041.webp</image:loc>
+      <image:title>Кований ніж «Польовий» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img042.webp</image:loc>
+      <image:title>Кований ніж «Польовий» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img043.webp</image:loc>
+      <image:title>Кований ніж «Польовий» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img044.webp</image:loc>
+      <image:title>Кований ніж «Польовий» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img141.jpg</image:loc>
+      <image:title>Кована шабля «Модель 1» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img143.jpg</image:loc>
+      <image:title>Кована шабля «Модель 1» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img145.jpg</image:loc>
+      <image:title>Кована шабля «Модель 1» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img147.jpg</image:loc>
+      <image:title>Кована шабля «Модель 1» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img142.jpg</image:loc>
+      <image:title>Кована шабля «Модель 1» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img144.jpg</image:loc>
+      <image:title>Кована шабля «Модель 1» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img146.jpg</image:loc>
+      <image:title>Кована шабля «Модель 1» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img148.jpg</image:loc>
+      <image:title>Кована шабля «Модель 1» ручної роботи, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img149.jpg</image:loc>
+      <image:title>Кована шабля «Модель 2» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img151.jpg</image:loc>
+      <image:title>Кована шабля «Модель 2» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img153.jpg</image:loc>
+      <image:title>Кована шабля «Модель 2» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img155.jpg</image:loc>
+      <image:title>Кована шабля «Модель 2» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img150.jpg</image:loc>
+      <image:title>Кована шабля «Модель 2» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img152.jpg</image:loc>
+      <image:title>Кована шабля «Модель 2» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img154.jpg</image:loc>
+      <image:title>Кована шабля «Модель 2» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img156.jpg</image:loc>
+      <image:title>Кована шабля «Модель 2» ручної роботи, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img157.jpg</image:loc>
+      <image:title>Кована шабля «Модель 3» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img159.jpg</image:loc>
+      <image:title>Кована шабля «Модель 3» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img161.jpg</image:loc>
+      <image:title>Кована шабля «Модель 3» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img163.jpg</image:loc>
+      <image:title>Кована шабля «Модель 3» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img158.jpg</image:loc>
+      <image:title>Кована шабля «Модель 3» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img160.jpg</image:loc>
+      <image:title>Кована шабля «Модель 3» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img162.jpg</image:loc>
+      <image:title>Кована шабля «Модель 3» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img164.jpg</image:loc>
+      <image:title>Кована шабля «Модель 3» ручної роботи, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img213.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img167.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img169.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img171.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img214.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img168.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img170.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img172.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4» ручної роботи, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img205.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4.1» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img207.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4.1» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img209.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4.1» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img211.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4.1» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img206.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4.1» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img208.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4.1» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img210.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4.1» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img212.jpg</image:loc>
+      <image:title>Кована шабля «Модель 4.1» ручної роботи, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/shabla-m5-1.jpg</image:loc>
+      <image:title>Кована шабля «Модель 5» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/shabla-m5-2.jpg</image:loc>
+      <image:title>Кована шабля «Модель 5» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/shabla-m5-3.jpg</image:loc>
+      <image:title>Кована шабля «Модель 5» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/shabla-m5-4.jpg</image:loc>
+      <image:title>Кована шабля «Модель 5» ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/shabla-m5-1t.jpg</image:loc>
+      <image:title>Кована шабля «Модель 5» ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/shabla-m5-2t.jpg</image:loc>
+      <image:title>Кована шабля «Модель 5» ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/shabla-m5-3t.jpg</image:loc>
+      <image:title>Кована шабля «Модель 5» ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/shabla-m5-4t.jpg</image:loc>
+      <image:title>Кована шабля «Модель 5» ручної роботи, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/sword-king-1.jpg</image:loc>
+      <image:title>Меч «Sword of the king» — дамаська сталь, ручна робота</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/sword-king-2.jpg</image:loc>
+      <image:title>Дамаський клинок з візерунком «ялинка»</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/sword-king-3.jpg</image:loc>
+      <image:title>Ефес меча — художнє литво, латунь</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/sword-king-4.jpg</image:loc>
+      <image:title>Піхви меча — дерево, шкіра, латунна бутероль</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/sword-king-1t.jpg</image:loc>
+      <image:title>Меч «Sword of the king» з дамаської сталі ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/sword-king-2t.jpg</image:loc>
+      <image:title>Меч «Sword of the king» з дамаської сталі ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/sword-king-3t.jpg</image:loc>
+      <image:title>Меч «Sword of the king» з дамаської сталі ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/sword-king-4t.jpg</image:loc>
+      <image:title>Меч «Sword of the king» з дамаської сталі ручної роботи, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/zweihander-1.jpg</image:loc>
+      <image:title>Цвайхандер — дворучний меч ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/zweihander-2.jpg</image:loc>
+      <image:title>Гарда цвайхандера — кручені кільця та парирувальні гаки</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/zweihander-3.jpg</image:loc>
+      <image:title>Клинок цвайхандера з долом</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/zweihander-4.jpg</image:loc>
+      <image:title>Цвайхандер — загальний вигляд</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/zweihander-1t.jpg</image:loc>
+      <image:title>Цвайхандер — дворучний меч ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/zweihander-2t.jpg</image:loc>
+      <image:title>Цвайхандер — дворучний меч ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/zweihander-3t.jpg</image:loc>
+      <image:title>Цвайхандер — дворучний меч ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/zweihander-4t.jpg</image:loc>
+      <image:title>Цвайхандер — дворучний меч ручної роботи, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img181.jpg</image:loc>
+      <image:title>Меч «Модель 1» ручної роботи з дамаської сталі</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img183.jpg</image:loc>
+      <image:title>Меч «Модель 1» ручної роботи з дамаської сталі</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img185.jpg</image:loc>
+      <image:title>Меч «Модель 1» ручної роботи з дамаської сталі</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img187.jpg</image:loc>
+      <image:title>Меч «Модель 1» ручної роботи з дамаської сталі</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img182.jpg</image:loc>
+      <image:title>Меч «Модель 1» ручної роботи з дамаської сталі, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img184.jpg</image:loc>
+      <image:title>Меч «Модель 1» ручної роботи з дамаської сталі, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img186.jpg</image:loc>
+      <image:title>Меч «Модель 1» ручної роботи з дамаської сталі, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img188.jpg</image:loc>
+      <image:title>Меч «Модель 1» ручної роботи з дамаської сталі, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img189.jpg</image:loc>
+      <image:title>Катана ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img191.jpg</image:loc>
+      <image:title>Катана ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img193.jpg</image:loc>
+      <image:title>Катана ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img195.jpg</image:loc>
+      <image:title>Катана ручної роботи</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img190.jpg</image:loc>
+      <image:title>Катана ручної роботи, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img192.jpg</image:loc>
+      <image:title>Катана ручної роботи, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img194.jpg</image:loc>
+      <image:title>Катана ручної роботи, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img196.jpg</image:loc>
+      <image:title>Катана ручної роботи, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img197.jpg</image:loc>
+      <image:title>Меч «Модель 2» ручної роботи з дамаської сталі</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img199.jpg</image:loc>
+      <image:title>Меч «Модель 2» ручної роботи з дамаської сталі</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img201.jpg</image:loc>
+      <image:title>Меч «Модель 2» ручної роботи з дамаської сталі</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img203.jpg</image:loc>
+      <image:title>Меч «Модель 2» ручної роботи з дамаської сталі</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img198.jpg</image:loc>
+      <image:title>Меч «Модель 2» ручної роботи з дамаської сталі, фото 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img200.jpg</image:loc>
+      <image:title>Меч «Модель 2» ручної роботи з дамаської сталі, фото 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img202.jpg</image:loc>
+      <image:title>Меч «Модель 2» ручної роботи з дамаської сталі, фото 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/img204.jpg</image:loc>
+      <image:title>Меч «Модель 2» ручної роботи з дамаської сталі, фото 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/forge-poster-1.jpg</image:loc>
+      <image:title>Кування меча — відео</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/forge-poster-2.jpg</image:loc>
+      <image:title>Кування меча — відео</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knifeviy.com.ua/images/forge-poster-3.jpg</image:loc>
+      <image:title>Кування меча — відео</image:title>
+    </image:image>
   </url>
 </urlset>
